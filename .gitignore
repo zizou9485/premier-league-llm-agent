@@ -1,0 +1,9 @@
+# Fichiers secrets
+.env
+
+# Dossiers inutiles à partager
+venv/
+__pycache__/
+
+# Base de données (trop lourd pour GitHub)
+premier_league.db
