@@ -10,7 +10,7 @@ L'idée c'est simple : au lieu d'écrire une requête SQL à chaque fois, on bra
 
 
 
-J'ai testé avec une question concrète — quelles équipes ont marqué le plus de buts en un seul match — et l'agent a retrouvé les scores exacts sans que j'écrive une ligne de SQL.
+J'ai testé avec une question concrète quelles équipes ont marqué le plus de buts en un seul matchet l'agent a retrouvé les scores exacts sans que j'écrive une ligne de SQL.
 
 
 
